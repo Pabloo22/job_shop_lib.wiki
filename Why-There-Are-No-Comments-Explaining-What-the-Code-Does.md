@@ -17,7 +17,7 @@ def plot_disjunctive_graph(
     color_map: str = "Dark2_r",
     draw_disjunctive_edges: bool = True,
 ) -> plt.Figure:
-    """Returns a plot of the disjunctive graph of the instance."""
+    """..."""
     # Set up the plot
     # ----------------
     plt.figure(figsize=figsize)
@@ -168,7 +168,7 @@ def plot_gantt_chart(
     cmap_name: str = "viridis",
     xlim: Optional[int] = None,
 ) -> tuple[Figure, plt.Axes]:
-    """Plots a Gantt chart for the schedule."""
+    """..."""
     fig, ax = _initialize_plot(schedule, title)
     legend_handles = _plot_machine_schedules(schedule, ax, cmap_name)
     _configure_legend(ax, legend_handles)
